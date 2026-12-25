@@ -10,4 +10,10 @@ In the full 5-predictor model corr_riders_evening_peak = -0.9607, full_model_r2 
 full_model_coef_evening_peak = 2.7852, full_model_coef_riders = 0.2662 | number match from output/part_c_results.txt) | it is supported
 
 Defects found across the the two runs (and verification checks)
-Defect 1 : (
+Defect 1 : These are 3 defects from baseline_run "Shared structural bottlenecks, Mumbai-specific stress points, Bengaluru-specific stress points". There is no information about a specific area and there are no numbers present because the agent was not given the grounding data to give the answers from nor the agent was specified what it was working on.
+Defect 2: / edge case check in guided run(agent/run_1.md), The agent provided numbers that match the output/part_b_results.txt and output/part_c_results.txt , the agent was provided with the grounding data and the agent stuck to the data provided with number upto two decimal points, there is no data that is made up, few of the numbers are not provided like duplicate rows or cleaned data number but that is okay as the data was not available in grounding_pack.md file. Explained the Andheri cluster and why the it is only cluster that is flagged.
+
+Baseline vs guided comparison 
+Adding agent_spec,md and grounding_pack.md transformed the assistant from generic quick commerce advisor to grounding analyst that cited the exact cluster and bottlenecks along with the welch's test from the files that are provided, no made up numbers or data was given.
+The grounding data had some guidelines given to the agent, to maintain the discipline and give the correct information, it clearly wrote where do the number have causation and if the number show something different to be labelled as cause unknown
+The grounding data did not change the fact the assistant remained as level 1 advisory chatbot with no access to the actual numbers or data for revenue loss, so that final decision is with the Regional Operations Director.
